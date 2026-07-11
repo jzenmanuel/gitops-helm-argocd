@@ -1,4 +1,4 @@
-﻿replicaCount: 2
+﻿replicaCount: 3
 
 image:
   repository: nginx
@@ -10,4 +10,4 @@ service:
   port: 80
 
 config:
-  message: "Despliegue inicial con Helm y Argo CD"
+  message: "Cambio aplicado automaticamente mediante GitOps"
