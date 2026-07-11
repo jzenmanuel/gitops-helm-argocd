@@ -1,0 +1,20 @@
+﻿apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-web-config
+  labels:
+    app.kubernetes.io/name: web-gitops
+    app.kubernetes.io/instance: {{ .Release.Name }}
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+      <meta charset="UTF-8">
+      <title>GitOps con Argo CD</title>
+    </head>
+    <body>
+      <h1>{{ .Values.config.message }}</h1>
+      <p>Aplicacion gestionada mediante Kubernetes, Helm y Argo CD.</p>
+    </body>
+    </html>
